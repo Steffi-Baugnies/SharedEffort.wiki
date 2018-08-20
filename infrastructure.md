@@ -1,0 +1,1 @@
+![infrastructure](https://github.com/Steffi-Baugnies/SharedEffort/blob/master/images/infra.PNG)
