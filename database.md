@@ -1,0 +1,1 @@
+![Database schema](https://github.com/Steffi-Baugnies/SharedEffort/blob/master/images/db.PNG)
